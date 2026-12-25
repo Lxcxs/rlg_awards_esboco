@@ -21,7 +21,7 @@ porcentagem = votos do indicado / total de votos da categoria * 100
 ```
 
 - O total é o **da categoria**, não o do site inteiro. A mesma pessoa pode estar em várias categorias, e cada uma conta separado.
-- Mostrar uma casa decimal, com vírgula: `37,4%`. Há categorias com quase 50 indicados, e sem a casa decimal muita gente ficaria igual.
+- Mostrar uma casa decimal, com vírgula: `37,4%`. Há categorias com mais de 50 indicados, e sem a casa decimal muita gente ficaria igual.
 - Por causa do arredondamento, a soma pode dar 99,9% ou 100,1%. Tudo bem.
 - Categoria sem nenhum voto: mostrar `0%` em todos, sem dividir por zero.
 - A ordem e o vencedor saem da contagem real, não da porcentagem arredondada.
