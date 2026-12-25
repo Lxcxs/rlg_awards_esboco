@@ -63,7 +63,8 @@ Dev, estes dois troféus já estão prontos em 3D e podem ir para o site de vota
 
 - **Troféu Crazy Man:** uma taça dourada com um doidão saindo de dentro. É um personagem inventado, não é o rosto de ninguém.
 - **Astro:** um busto de cromo escuro com clima de espaço, inspirado no Surfista Prateado. Se for refazer, use só como inspiração, sem copiar a arte oficial, porque o personagem é da Marvel.
-- **Arquivos:** `trofeu-crazy-man.png` e `trofeu-astro.png`, em `assets/img/trofeus/`, com 720 x 1104 e fundo transparente. Se precisar de imagem maior ou do arquivo do Blender para animar, é só pedir.
+- **Arquivos:** `trofeu-crazy-man.png` e `trofeu-astro.png`, em `assets/img/trofeus/`, com 720 x 1104 e fundo transparente. Para o site, essas imagens bastam.
+- **Arquivos do Blender:** `trofeu-crazy-man.blend` e `trofeu-astro.blend`, em `trofeus-3d/`, feitos no Blender 5.0. Use só se for animar, girar o troféu ou gerar uma imagem maior. Não precisam ir para o ar com o site.
 - **Onde aparecem:** embaixo do nome da categoria, em `categorias.html` (`#trofeu-crazy-man` e `#astro`). Essa parte da página é azul, então mantenha o fundo transparente.
 
 ## Onde está cada coisa
@@ -72,5 +73,6 @@ Dev, estes dois troféus já estão prontos em 3D e podem ir para o site de vota
 - `streamers.html`, `lives.html`, `imagens.html`: páginas de apoio.
 - `css/`: `base.css` vale para todas as páginas, e cada página tem o seu arquivo.
 - `assets/img/`: fotos, capas e troféus.
+- `trofeus-3d/`: arquivos do Blender dos dois troféus. O site não usa essa pasta.
 
 Clicar na foto ou na capa abre o canal, a rede social ou o clipe. O botão de votar precisa ser separado desse link.
