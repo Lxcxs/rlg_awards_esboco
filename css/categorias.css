@@ -9,6 +9,9 @@
 .categoria h3 { font-size: clamp(2rem, 3.4vw, 3rem); }
 .a-definir { align-self: center; opacity: .8; }
 
+/* Categorias com troféu próprio: Troféu Crazy Man e Astro */
+.com-trofeu img { width: 13rem; height: auto; margin-top: 1rem; }
+
 /* Indicados que são pessoas */
 .indicados { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1rem; }
 .indicados span { display: block; overflow-wrap: anywhere; margin-top: .5rem; font-weight: 700; line-height: 1.2; }
@@ -42,6 +45,7 @@
 
 @media (max-width: 760px) {
   .categoria { grid-template-columns: 1fr; }
+  .com-trofeu img { width: 11rem; }
   .indicados { grid-template-columns: repeat(3, 1fr); }
   .indicados.todos { grid-template-columns: repeat(4, 1fr); gap: .75rem .6rem; }
   .todos span { font-size: .85rem; overflow-wrap: anywhere; }
