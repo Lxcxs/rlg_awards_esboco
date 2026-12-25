@@ -1,0 +1,15 @@
+/* STREAMERS: streamers.html */
+
+.apresentador { display: grid; grid-template-columns: minmax(12rem, 24rem) 1fr; gap: clamp(1.25rem, 4vw, 3.5rem); align-items: end; background: var(--rosa); color: #fff; }
+.apresentador h2 { font-size: clamp(3rem, 10vw, 8rem); line-height: .8; }
+.apresentador p { margin: 1rem 0; font-size: 1.2rem; }
+
+.elenco { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 2rem 1.25rem; }
+.elenco h3 { margin-top: .75rem; font-size: 1.75rem; }
+.elenco a, .elenco .sem-link { display: inline-block; margin-top: .3rem; }
+
+
+@media (max-width: 600px) {
+  .apresentador { grid-template-columns: 1fr; }
+  .elenco { grid-template-columns: 1fr 1fr; }
+}

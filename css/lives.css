@@ -1,0 +1,20 @@
+/* LIVES: lives.html */
+
+.agenda > li {
+  display: grid; grid-template-columns: 13rem 1fr auto; gap: .75rem 2rem; align-items: center;
+  padding: 1.1rem 0; border-top: 4px solid var(--tinta);
+}
+.agenda .mes { font-weight: 700; color: var(--rosa); }
+.agenda h3 { font-size: clamp(2rem, 4.5vw, 3.4rem); }
+.agenda .quem { margin-top: .35rem; }
+.agenda .fotos { display: flex; flex-wrap: wrap; }
+.agenda .foto { width: 4.5rem; }
+
+.cortes { background: var(--azul); color: #fff; }
+.cortes li { padding: .9rem 0; border-top: 2px solid #fff; }
+.cortes a { font-size: 1.2rem; font-weight: 700; }
+
+@media (max-width: 760px) {
+  .agenda > li { grid-template-columns: 1fr; gap: .4rem; }
+  .agenda .foto { width: 3.5rem; }
+}

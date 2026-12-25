@@ -1,0 +1,28 @@
+/* PÁGINA INICIAL: index.html */
+
+.cartaz { background: var(--iris); overflow: hidden; }
+.cartaz-texto { padding: clamp(1.5rem, 4vw, 3rem) var(--margem) 1.5rem; }
+.cartaz h1 { font-size: min(18.5vw, 21rem); line-height: .76; white-space: nowrap; letter-spacing: -.02em; }
+.cartaz h1 span { display: block; }
+.cartaz-apoio {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 1.25rem 3rem; margin-top: clamp(1.5rem, 3vw, 2.75rem);
+}
+.cartaz-apoio p { max-width: 34rem; font-size: clamp(1.15rem, 1.8vw, 1.5rem); line-height: 1.35; font-weight: 600; }
+.botoes { display: flex; flex-wrap: wrap; gap: .75rem; }
+.botao { padding: .8rem 1.4rem; background: var(--tinta); color: #fff; font-weight: 700; text-decoration: none; }
+.botao:hover { background: var(--azul); }
+
+/* Mural: foto e nome de cada streamer */
+.mural { display: grid; grid-template-columns: repeat(10, 1fr); background: var(--tinta); color: #fff; }
+.mural span { display: block; padding: .45rem .5rem .7rem; font-size: .875rem; font-weight: 600; line-height: 1.15; }
+
+.lista-categorias { columns: 3 17rem; column-gap: 3rem; }
+.lista-categorias a {
+  display: inline-block; padding: .3rem 0;
+  font: 700 clamp(1.7rem, 2.6vw, 2.3rem)/1 var(--titulo); text-decoration: none;
+}
+.lista-categorias a:hover { color: var(--rosa); text-decoration: underline; text-decoration-thickness: 3px; }
+
+@media (max-width: 1100px) { .mural { grid-template-columns: repeat(6, 1fr); } }
+@media (max-width: 700px) { .mural { grid-template-columns: repeat(4, 1fr); } }

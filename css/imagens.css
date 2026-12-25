@@ -1,0 +1,12 @@
+/* IMAGENS: imagens.html */
+
+.prints { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem; }
+.prints img, .print-vazio { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.print-vazio { display: grid; place-content: center; padding: 1rem; border: 3px dashed var(--azul); text-align: center; overflow-wrap: anywhere; }
+.prints figcaption { margin-top: .5rem; font-weight: 700; }
+
+.parede { background: var(--azul); color: #fff; }
+.fotos-streamers { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1rem; }
+.fotos-streamers figcaption { margin-top: .35rem; }
+
+@media (max-width: 600px) { .fotos-streamers { grid-template-columns: repeat(3, 1fr); } .prints { grid-template-columns: 1fr; } }
