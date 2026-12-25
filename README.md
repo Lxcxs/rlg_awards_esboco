@@ -53,18 +53,18 @@ A contagem real fica guardada no banco e só aparece em área interna, com login
 
 Os nomes e números acima são só exemplo.
 
-## Pedido: dois troféus especiais
+## Dois troféus especiais
 
-Dev, vê se você tem como fazer estes dois troféus para o site. O que está no esboço é só ilustração de referência, pode melhorar à vontade.
+Dev, estes dois troféus já estão prontos em 3D e podem ir para o site de votação do jeito que estão.
 
 | Troféu Crazy Man | Astro |
 | --- | --- |
-| <img src="assets/img/trofeus/trofeu-crazy-man.png" width="220" alt="Taça dourada com a cabeça do Fontinnele saindo de dentro"> | <img src="assets/img/trofeus/trofeu-astro.png" width="220" alt="Troféu de um surfista prateado em cima da prancha"> |
+| <img src="assets/img/trofeus/trofeu-crazy-man.png" width="220" alt="Taça dourada com um doidão saindo de dentro: olhos em espiral, cabelo arrepiado e um parafuso solto na cabeça"> | <img src="assets/img/trofeus/trofeu-astro.png" width="220" alt="Busto de cromo escuro com estrelas em volta"> |
 
-- **Troféu Crazy Man:** uma taça com esta cara do Fontinnele. A foto original está em `assets/img/trofeus/referencia-crazy-man.png`. Ela é pequena (187 x 233), então, se for fazer em tamanho grande ou em 3D, peça uma versão maior.
-- **Astro:** um troféu com referência ao Surfista Prateado: corpo cromado, em cima da prancha, com clima de espaço. Use como inspiração, sem copiar a arte oficial, porque o personagem é da Marvel.
-- **Onde aparecem:** embaixo do nome da categoria, em `categorias.html` (`#trofeu-crazy-man` e `#astro`). Use fundo transparente, porque essa parte da página é azul.
-- **Se não der para fazer:** use as ilustrações que já estão aí.
+- **Troféu Crazy Man:** uma taça dourada com um doidão saindo de dentro. É um personagem inventado, não é o rosto de ninguém.
+- **Astro:** um busto de cromo escuro com clima de espaço, inspirado no Surfista Prateado. Se for refazer, use só como inspiração, sem copiar a arte oficial, porque o personagem é da Marvel.
+- **Arquivos:** `trofeu-crazy-man.png` e `trofeu-astro.png`, em `assets/img/trofeus/`, com 720 x 1104 e fundo transparente. Se precisar de imagem maior ou do arquivo do Blender para animar, é só pedir.
+- **Onde aparecem:** embaixo do nome da categoria, em `categorias.html` (`#trofeu-crazy-man` e `#astro`). Essa parte da página é azul, então mantenha o fundo transparente.
 
 ## Onde está cada coisa
 
